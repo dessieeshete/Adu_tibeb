@@ -1,0 +1,129 @@
+/* client/src/index.css */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Theme colors (purple header/footer, gold buttons) */
+  --brand-light-blue: #6e2b62; /* deep purple from logo for header/footer */
+  --brand-blue-contrast: #f0d98a; /* soft gold for text/icons on purple */
+  --brand-light-gold: #d4af37; /* gold for buttons */
+  --brand-gold-contrast: #b8860b; /* darker gold for hover/borders */
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: var(--brand-light-blue); /* brand purple for inline links */
+  text-decoration: inherit;
+}
+a:hover {
+  color: #8a3d7a; /* slightly lighter purple on hover */
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f9f9f9; /* Light background for the shop */
+  color: #333; /* Dark text */
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0; /* Remove default Vite padding */
+  text-align: center;
+  width: 100%; /* Ensure root takes full width */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--brand-light-gold); /* light gold */
+  cursor: pointer;
+  transition: background-color 0.25s, border-color 0.25s;
+  color: #2c1a00; /* dark text for contrast on gold */
+}
+button:hover {
+  background-color: var(--brand-gold-contrast);
+  border-color: var(--brand-gold-contrast);
+  color: #fff; /* ensure readable text on darker gold */
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Basic Form Styles */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+  width: 100%;
+  padding: 0.8em;
+  margin-bottom: 1em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Include padding in width */
+  font-size: 1em;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5em;
+  font-weight: bold;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 1em;
+}
+
+/* Main Content Area */
+main {
+  flex-grow: 1; /* Allows main content to take up available vertical space */
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Flex utilities */
+.flex {
+  display: flex;
+}
+.justify-center {
+  justify-content: center;
+}
+.items-center {
+  align-items: center;
+}
+.gap-4 {
+  gap: 1rem;
+}
+.flex-col {
+  flex-direction: column;
+}

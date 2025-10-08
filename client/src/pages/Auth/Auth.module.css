@@ -1,0 +1,84 @@
+.authContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(80vh - 40px); /* Adjust based on header/footer */
+  padding: 2rem;
+}
+
+.authForm {
+  background-color: #fff;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.authForm h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #2c3e50;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.authButton {
+  background-color: var(--brand-gold-contrast); /* golden */
+  color: white;
+  border: none;
+  padding: 0.6rem 1.1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  box-shadow: 0 2px 8px rgba(218, 165, 32, 0.3);
+}
+
+.authButton:hover {
+  background-color: var(--brand-light-gold);
+  color: var(--brand-blue-contrast);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(218, 165, 32, 0.4);
+}
+
+.authButton:active {
+  transform: translateY(0);
+}
+.authLink {
+  margin-top: 1.5rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.authLink a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.authLink a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,126 @@
+.homePage {
+    padding: 2rem;
+}
+
+.heroSection {
+    background-color: #f0f8ff; /* Light blue background */
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    border-radius: 10px;
+    margin-bottom: 3rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.heroContent {
+    max-width: 500px;
+    text-align: left;
+}
+
+.heroContent h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.heroContent p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.shopNowButton {
+    background-color: var(--brand-light-gold); /* light gold */
+    color: #333;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.shopNowButton:hover {
+    background-color: var(--brand-gold-contrast);
+    color: white;
+}
+
+.heroImagePlaceholder {
+    width: 50%;
+    max-width: 600px; /* Adjust as needed */
+    height: 400px;
+    background-color: #ccc; /* Placeholder background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.heroImagePlaceholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image covers the area */
+}
+
+.featuredProducts {
+    margin-bottom: 3rem;
+}
+
+.featuredProducts h2, .testimonials h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+}
+
+.productsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.testimonialCards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.testimonialCard {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    max-width: 400px;
+    text-align: center;
+}
+
+.testimonialCard p {
+    font-style: italic;
+    margin-bottom: 1rem;
+    color: #444;
+}
+
+.testimonialCard h4 {
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    .heroSection {
+        flex-direction: column;
+        text-align: center;
+    }
+    .heroContent {
+        max-width: 100%;
+    }
+    .heroImagePlaceholder {
+        width: 100%;
+        height: 300px;
+    }
+    .productsGrid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}

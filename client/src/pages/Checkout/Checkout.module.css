@@ -1,0 +1,161 @@
+.checkoutPage {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.checkoutPage h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+}
+
+.checkoutForm {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.section {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 1.5rem;
+    background-color: #f9f9f9;
+}
+
+.section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.8rem;
+}
+
+.formGroup {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.formGroup label {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #555;
+}
+
+.formGroup input {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.paymentOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.paymentOption {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.paymentOption input[type="radio"] {
+    transform: scale(1.2); /* Make radio button slightly larger */
+    margin-right: 0.5rem;
+}
+
+.paymentOption label {
+    font-weight: normal;
+    margin-bottom: 0; /* Override default label margin */
+    cursor: pointer;
+}
+
+.paymentInput {
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.bankTransferDetails {
+    margin-top: 1rem;
+    background-color: #f0f8ff;
+    padding: 1rem;
+    border-radius: 4px;
+    border: 1px dashed #a0d0ff;
+}
+
+.bankTransferDetails p {
+    margin-bottom: 0.5rem;
+    color: #444;
+}
+
+.orderSummary {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.orderSummary p, .orderSummary h3 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.orderSummary p span, .orderSummary h3 span {
+    font-weight: bold;
+    color: #333;
+}
+
+.summaryLine {
+    border-top: 1px dashed #eee;
+    padding-top: 0.5rem;
+    margin-top: 1rem;
+}
+
+.totalLine {
+    font-size: 1.5rem;
+    color: #e74c3c;
+    border-top: 2px solid #ddd;
+    padding-top: 1rem;
+    margin-top: 1.5rem;
+}
+
+.placeOrderButton {
+    background-color: var(--brand-light-gold); /* light gold */
+    color: #333;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: center;
+    width: 50%;
+    margin-top: 1rem;
+    transition: background-color 0.2s;
+}
+
+.placeOrderButton:hover {
+    background-color: var(--brand-gold-contrast);
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .checkoutPage {
+        padding: 1rem;
+    }
+    .placeOrderButton {
+        width: 80%;
+    }
+}

@@ -1,0 +1,17 @@
+/* client/src/App.css */
+/* Add global styles, resets, or variables here */
+/* For example, a global container or layout adjustments */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+  padding: 20px;
+  max-width: 1200px; /* Limit content width */
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box; /* Include padding in element's total width and height */
+}
